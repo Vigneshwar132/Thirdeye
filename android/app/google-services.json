@@ -1,0 +1,130 @@
+{
+  "project_info": {
+    "project_number": "727564043033",
+    "project_id": "ezpaypro",
+    "storage_bucket": "ezpaypro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727564043033:android:4cb59530d1d2d294b1bb88",
+        "android_client_info": {
+          "package_name": "com.example.customer2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "727564043033-vln13nj906rkdpgh8lilfo7b79b226d9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.customer2",
+            "certificate_hash": "b61b3c65feacff9ae64a1b2b190eeaf85ce94a69"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzfuruaIKBxhdU643SqUGHGT3JwAX0ZfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "727564043033-fetjf20u5ar2mj6tir2h5hi5td48ovbp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "727564043033-9ugrf5qsbh1kupm8k6lnf283av95h1g2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.customer2"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727564043033:android:a40cdb3b53ef05c5b1bb88",
+        "android_client_info": {
+          "package_name": "com.example.merchant2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "727564043033-jhap02cq701sd39h67j8a0bgsicdslcr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.merchant2",
+            "certificate_hash": "b61b3c65feacff9ae64a1b2b190eeaf85ce94a69"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzfuruaIKBxhdU643SqUGHGT3JwAX0ZfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "727564043033-fetjf20u5ar2mj6tir2h5hi5td48ovbp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "727564043033-9ugrf5qsbh1kupm8k6lnf283av95h1g2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.customer2"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727564043033:android:0d8df78a8815a2c8b1bb88",
+        "android_client_info": {
+          "package_name": "com.example.thirdeye"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "727564043033-j1kiqtrmu7abbgo0tlfp1lm7lupl95nq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.thirdeye",
+            "certificate_hash": "b61b3c65feacff9ae64a1b2b190eeaf85ce94a69"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzfuruaIKBxhdU643SqUGHGT3JwAX0ZfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "727564043033-fetjf20u5ar2mj6tir2h5hi5td48ovbp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "727564043033-9ugrf5qsbh1kupm8k6lnf283av95h1g2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.customer2"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
